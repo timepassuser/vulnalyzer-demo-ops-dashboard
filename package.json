@@ -1,0 +1,28 @@
+{
+  "name": "vulnalyzer-demo-ops-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Demo-only vulnerable ops dashboard target for vulnalyzer scans.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "audit": "npm audit --omit=dev"
+  },
+  "dependencies": {
+    "adm-zip": "0.4.7",
+    "axios": "0.21.1",
+    "cookie": "0.4.0",
+    "debug": "2.6.8",
+    "ejs": "2.5.7",
+    "express": "4.16.0",
+    "formidable": "1.2.1",
+    "jquery": "3.4.0",
+    "lodash": "4.17.15",
+    "marked": "0.3.9",
+    "minimist": "0.0.8",
+    "moment": "2.19.3",
+    "node-serialize": "0.0.4",
+    "tar": "4.4.8",
+    "xml2js": "0.4.19"
+  }
+}
